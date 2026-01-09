@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="flex justify-center gap-3 bg-black h-10 p-2">
+        <p class="text-white">Summer Sale for all Swim Suits and Free Express Delivery-50%!</p>
+        <a href="shop.html" class="text-white font-bold">Shop Now</a>
+        <p class="ml-60 text-white">English<i class="fa-solid fa-angle-down"></i></p>
+    </div>
+    <!--nav bar-->
+    <nav class="flex justify-around p-5">
+        <div>
+            <p class="font-bold text-2xl">Exclusive</p>
+        </div>
+        <div class="">
+            <ul class="flex gap-6">
+                <li><a href="#" class="text hover:underline">Home</a></li>
+                <li><a href="contact.html" class="text hover:underline">Contact</a></li>
+                <li><a href="about.html" class="text hover:underline">About</a></li>
+                <li><a href="sign.html" class="text hover:underline">Sign Up</a></li>
+            </ul>
+        </div>
+        <div class="flex justify-between gap-3">
+            <form class=" border-1 border-solid w-55 rounded-xl border-gray-400">
+                <select name="search1" id="search">
+                    <option selected disabled>What are you looking for?
+                    </option>
+                </select>
+            </form>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+    </nav>
+    <hr class="text-gray-400">
+    <!--header section-->
+    <div class="flex justify-around mt-3">
+        <div>
+            <aside class="w-64 bg-white">
+                <ul class="space-y-4 text-sm text-gray-800">
+                    <li class="flex items-center justify-between cursor-pointer hover:text-black">
+                        <span>Woman’s Fashion</span>
+                        <span class="text-gray-400">&gt;</span>
+                    </li>
+
+                    <li class="flex items-center justify-between cursor-pointer hover:text-black">
+                        <span>Men’s Fashion</span>
+                        <span class="text-gray-400">&gt;</span>
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Electronics
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Home & Lifestyle
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Medicine
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Sports & Outdoor
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Baby’s & Toys
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Groceries & Pets
+                    </li>
+
+                    <li class="cursor-pointer hover:text-black">
+                        Health & Beauty
+                    </li>
+                </ul>
+            </aside>
+
+        </div>
+        <div class="bg-black text-white w-[1000PX]">
+            <div class="grid grid-cols-2">
+                <div>
+                    <div class="mt-15 flex ml-15">
+                        <i class="fa-brands fa-apple text-4xl"></i>
+                        <p class="p-2">iPhone 14 Series</p>
+                    </div>
+                    <p class="ml-15 text-5xl">Up to 10% <br>off Voucher</p>
+                    <a href="shop.html" class="ml-15  text hover:underline">Shop Now <i
+                            class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div>
+                    <img src="image2.png" alt="image2" class="p-12">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Product Cards-->
+    <!----flash sales-->
+    <div class="flex px-8">
+        <p class="text-xl text-red-600 font-bold mt-2 ml-3"><i class="fa-solid fa-square" class="h-10 w-5"></i>Today's
+        </p>
+    </div>
+    <div class="flex mt-7 px-8">
+        <h1 class="font-bold text-5xl py-3">Flash Sales</h1>
+        <div class="ml-25">
+            <div class="flex gap-9">
+                <span class="text-sm font-bold">Days</span>
+                <span class="text-sm font-bold">Hours</span>
+                <span class="text-sm font-bold">Minutes</span>
+                <span class="text-sm font-bold">Seconds</span>
+            </div>
+            <div class="flex gap-4">
+                <span class="text-4xl font-bold">03</span>
+                <span class="font-bold text-yellow-600 text-3xl">:</span>
+                <span class="text-4xl font-bold">23</span>
+                <span class="font-bold text-yellow-600 text-3xl">:</span>
+                <span class="text-4xl font-bold">19</span>
+                <span class="font-bold text-yellow-600 text-3xl">:</span>
+                <span class="text-4xl font-bold">56</span>
+            </div>
+        </div>
+        <div class="flex ml-130">
+            <div><i class="fa-solid fa-circle-arrow-left"></i></div>
+            <div><i class="fa-solid fa-circle-arrow-right "></i></div>
+        </div>
+    </div>
+    <!-----Cards-->
+    <div class="grid grid-cols-4">
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-between py-3 px-3">
+                    <span> <button class="px-5 py-1 bg-red-600 text-white rounded-md">-40%</button></span>
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/redcon.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">HAVIT HV-G92 Gamepad</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$120</span>
+                <span class="text-gray-600 line-through">$160</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-between py-3 px-3">
+                    <span> <button class="px-5 py-1 bg-red-600 text-white rounded-md">-35%</button></span>
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/keyboard.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">AK-900 Wired Keyboard</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$960</span>
+                <span class="text-gray-600 line-through">$1160</span>
+            </div>
+            <div class="flex">
+                <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                <p class="text-gray-500"><i class="fa-solid fa-star"></i></p>
+            </div>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-between py-3 px-3">
+                    <span> <button class="px-5 py-1 bg-red-600 text-white rounded-md">-30%</button></span>
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/monitor.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">IPS LCD Gaming Monitor</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$370</span>
+                <span class="text-gray-600 line-through">$400</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-between py-3 px-3">
+                    <span> <button class="px-5 py-1 bg-red-600 text-white rounded-md">-25%</button></span>
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/chair2 (1).jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">S-Series Comfort Chair</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$375</span>
+                <span class="text-gray-600 line-through">$400</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+    </div>
+    <div class="flex justify-center mt-10 mb-10">
+        <button class="text-white bg-orange-700 px-7 py-5 hover:bg-gray-400"><a href="shop.html">View all</a></button>
+    </div>
+    <hr class="text-gray-400">
+    <!--best Selling Products-->
+    <div class="mt-50">
+        <div class="flex justify-around">
+            <div>
+                <div class="text-orange-600 flex gap-3">
+                    <p><i class="fa-solid fa-square-full"></i> This month</p>
+                </div>
+                <p class="text-black text-4xl font-bold">Best Selling Products</p>
+            </div>
+            <div>
+                <button class="bg-orange-700 text-white px-7 py-3"><a href="shop.html">view all</a></button>
+            </div>
+        </div>
+    </div>
+    <!--category icon section-->
+    <div class="mt-10 flex justify-around ">
+        <div class="flex gap-4">
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <p>Phones</p>
+            </div>
+
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-solid fa-display"></i>
+                <p>Computers</p>
+            </div>
+
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-regular fa-clock"></i>
+                <p>SmartWatch</p>
+            </div>
+
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-regular fa-camera"></i>
+                <p>Camera</p>
+            </div>
+
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-regular fa-headphones"></i>
+                <p>HeadPhones</p>
+            </div>
+
+            <div class="category-card border-1 text-center w-35 h-30 p-7">
+                <i class="fa-solid fa-gamepad"></i>
+                <p>Gaming</p>
+            </div>
+        </div>
+
+    </div>
+    <!--category-->
+    <div class="mt-50">
+        <div class="flex justify-around">
+            <div>
+                <div class="text-orange-600 flex gap-3">
+                    <p><i class="fa-solid fa-square-full"></i> Categories</p>
+                </div>
+                <p class="text-black text-4xl font-bold">Browse by Category</p>
+            </div>
+            <div>
+                <button class=" text-gray-400 px-7 py-3 "><i class="fa-solid fa-circle-arrow-left"></i><i
+                        class="fa-solid fa-circle-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    <div class="grid grid-cols-4">
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-end py-3 px-3">
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/pinkj.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">The North Coat</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$260</span>
+                <span class="text-gray-600 line-through">$360</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-end py-3 px-3">
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/purse.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">Gucci duffle bag</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$960</span>
+                <span class="text-gray-600 line-through">$1160</span>
+            </div>
+            <div class="flex">
+                <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                <p class="text-gray-500"><i class="fa-solid fa-star"></i></p>
+            </div>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-end py-3 px-3">
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/cpu.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">RGB Liquid CPU Cooler</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$160</span>
+                <span class="text-gray-600 line-through">$170</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+        <div class=" h-[450px] w-[270px] ml-8 mt-8">
+            <div class="bg-gray-200 h-[300px] w-[270px]">
+                <div class="flex justify-end py-3 px-3">
+                    <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                            class="fa-regular fa-eye"></i></span>
+                </div>
+                <div class="flex justify-between py-3 px-8">
+                    <span><img src="/studytable.jpeg" alt="image" class=""></span>
+                </div>
+            </div>
+            <p class="mt-5 font-bold">Small Bookshelf</p>
+            <div class="py-2"><span class="text-red-500 mt-4">$360</span>
+            </div>
+            <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+    </div>
+    <!--banner section-->
+    <div class=" flex items-center justify-center min-h-screen mt-10 mb-10">
+
+        <div class="w-full max-w-6xl bg-[#0d0d0d] text-white overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 p-10">
+
+                <!-- LEFT CONTENT -->
+                <div class="flex flex-col justify-center space-y-6">
+
+                    <!-- Categories & Rating -->
+                    <div class="flex items-center space-x-4 text-sm">
+                        <span class="text-green-400">Categories</span>
+                    </div>
+
+                    <!-- Heading -->
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                        Enhance Your <br />
+                        Music Experience
+                    </h1>
+
+                    <!-- Countdown -->
+                    <div class="flex space-x-4">
+                        <div class="bg-white text-black px-4 py-2 rounded text-center">
+                            <p class="text-xl font-bold">23</p>
+                            <p class="text-xs">Hours</p>
+                        </div>
+                        <div class="bg-white text-black px-4 py-2 rounded text-center">
+                            <p class="text-xl font-bold">05</p>
+                            <p class="text-xs">Days</p>
+                        </div>
+                        <div class="bg-white text-black px-4 py-2 rounded text-center">
+                            <p class="text-xl font-bold">59</p>
+                            <p class="text-xs">Minutes</p>
+                        </div>
+                        <div class="bg-white text-black px-4 py-2 rounded text-center">
+                            <p class="text-xl font-bold">35</p>
+                            <p class="text-xs">Seconds</p>
+                        </div>
+                    </div>
+
+                    <!-- Button -->
+                    <button
+                        class="w-fit bg-green-400 hover:bg-green-500 text-white font-semibold px-6 py-3 rounded transition">
+                        Buy Now!
+                    </button>
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="flex items-center justify-center relative">
+                    <img src="speaker.png" alt="Speaker" class="max-w-full h-auto rounded-full object-contain" />
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <!--Our Products-->
+    <div class="mt-10">
+        <div class="flex justify-around">
+            <div>
+                <div class="text-orange-600 flex gap-3">
+                    <p><i class="fa-solid fa-square-full"></i>Our Products</p>
+                </div>
+                <p class="text-black text-4xl font-bold">Explore our Products</p>
+            </div>
+            <div>
+                <button class=" text-gray-400 px-7 py-3 "><i class="fa-solid fa-circle-arrow-left"></i><i
+                        class="fa-solid fa-circle-arrow-right"></i></button>
+            </div>
+        </div>
+        <div class="grid grid-cols-4">
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/dog.jpeg" alt="image" class="w-[119px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">Breed Dry Dog Food</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$100</span>
+                    <span class="text-gray-600 line-through">$360</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    <p class="text-gray-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/camera.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">CANON EOS DSLR Camera</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$360</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <p class="text-gray-400"><i class="fa-solid fa-star"></i></p>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/laptop.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">ASUS FHD Gaming Laptop</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$700</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/creams.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">Curology Product Set</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$500</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <p class="text-gray-400"><i class="fa-solid fa-star"></i></p>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/car.jpeg" alt="image" class="w-[130px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">Kids Electric Car</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$960</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/shoes.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">Jr.Zoom Soccer Cleats</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$1160</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/blackcon.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">GP11 Shooter USB Gamepad</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$660</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </p>
+                </div>
+            </div>
+            <div class=" h-[450px] w-[270px] ml-8 mt-8">
+                <div class="bg-gray-200 h-[300px] w-[270px]">
+                    <div class="flex justify-end py-3 px-3">
+                        <span class="bg-white text-2xl rounded-full"><i class="fa-regular fa-heart"></i> <br><i
+                                class="fa-regular fa-eye"></i></span>
+                    </div>
+                    <div class="flex justify-between py-3 px-8">
+                        <span><img src="/jacket.jpeg" alt="image" class="w-[115px] h-[180px] ml-12"></span>
+                    </div>
+                </div>
+                <p class="mt-5 font-bold">Quilted Satin Jacket</p>
+                <div class="py-2"><span class="text-red-500 mt-4">$660</span>
+                </div>
+                <div class="flex">
+                    <p class="text-yellow-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center mt-10 mb-10">
+            <button class="text-white bg-orange-700 px-7 py-5 hover:bg-gray-400"><a href="shop.html">View All Products</a></button>
+        </div>
+        <!--new arrival-->
+        <div class="mt-50 mb-10">
+            <div class="flex ml-10">
+                <div>
+                    <div class="text-orange-600 flex gap-3">
+                        <p><i class="fa-solid fa-square-full"></i> Featured</p>
+                    </div>
+                    <p class="text-black text-4xl font-bold">New Arrival</p>
+                </div>
+            </div>
+        </div>
+        <section class="max-w-7xl mx-auto p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <!-- LEFT: PlayStation Card -->
+                <div class="relative bg-black  overflow-hidden lg:row-span-2 w-[570px] h-[600px]">
+                    <img src="/ps5.jpeg" alt="PlayStation 5" class="w-full h-full object-cover opacity-90" />
+                    <div class="absolute bottom-6 left-6 text-white max-w-xs">
+                        <h2 class="text-2xl font-semibold mb-2">PlayStation 5</h2>
+                        <p class="text-sm text-gray-300 mb-3">
+                            Black and White version of the PS5 coming out on sale.
+                        </p>
+                        <a href="#" class="inline-block border-b border-white text-sm">
+                            Shop Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="grid grid-rows-2 px-48 gap-6  lg:col-span-2 ">
+
+                    <!-- Women's Collection -->
+                    <div class="relative bg-black  overflow-hidden w-[570px] h-[284px]">
+                        <img src="/girlhat.jpeg" alt="Women's Collection" class="w-full h-full object-cover opacity-80" />
+                        <div class="absolute inset-0 flex items-center px-8 text-white">
+                            <div>
+                                <h2 class="text-2xl font-semibold mb-2">
+                                    Women’s Collections
+                                </h2>
+                                <p class="text-sm text-gray-300 mb-3">
+                                    Featured woman collections that give you another vibe.
+                                </p>
+                                <a href="#" class="inline-block border-b border-white text-sm">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Right Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- Speakers -->
+                        <div class="relative bg-black  overflow-hidden">
+                            <img src="/pips.jpeg" alt="Speakers" class="w-full h-full object-cover opacity-80" />
+                            <div class="absolute bottom-6 left-6 text-white">
+                                <h3 class="text-xl font-semibold">Speakers</h3>
+                                <p class="text-sm text-gray-300 mb-2">
+                                    Amazon wireless speakers
+                                </p>
+                                <a href="#" class="inline-block border-b border-white text-sm">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Perfume -->
+                        <div class="relative bg-black  overflow-hidden">
+                            <img src="/perfumes.jpeg" alt="Perfume" class="w-full h-full object-cover opacity-80" />
+                            <div class="absolute bottom-6 left-6 text-white">
+                                <h3 class="text-xl font-semibold">Perfume</h3>
+                                <p class="text-sm text-gray-300 mb-2">
+                                    GUCCI INTENSE OUD EDP
+                                </p>
+                                <a href="#" class="inline-block border-b border-white text-sm">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!--Icon section-->
+        <sec class="flex justify-around ml-15 mr-15 mt-40 mb-40">
+            <div class=>
+                <img src="/truck.jpeg" class="ml-23" alt="">
+                <h1 class="font-bold text-3xl ml-2 mt-5">FREE AND FAST DELIVERY</h1>
+                <p class="text-xl text-gray-700 ml-3">Free delivery for all orders over $140</p>
+            </div>
+            <div class="">
+                <img src="/head.jpeg" class="ml-23" alt="">
+                <h1 class="font-bold text-3xl ml-2 mt-5">24/7 CUSTOMER SERVICE</h1>
+                <p class="text-xl text-gray-700 ml-5">Friendly 24/7 customer service</p>
+            </div>
+            <div class="">
+                <img src="/tick.jpeg" class="ml-23" alt="">
+                <h1 class="font-bold text-3xl ml-2 mt-5">Money Back Guarantee</h1>
+                <p class="text-xl text-gray-700 ml-5 ">We return money within 30 days</p>
+            </div>
+        </sec>
+        <!--Footer section-->
+        <footer class="w-full bg-black text-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-16 py-20">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-12">
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Exclusive</h3>
+                        <p class="mb-2">Subscribe</p>
+                        <p class="text-sm mb-4">Get 10% off your first order</p>
+                        <div class="flex items-center border border-gray-600 rounded px-3 py-2 max-w-xs">
+                            <input type="email" placeholder="Enter your email"
+                                class="bg-transparent outline-none flex-1 text-sm placeholder-gray-500" />
+                            <span class="">➤</span>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Support</h3>
+                        <p class="text-sm mb-2">111 Bijoy sarani, Dhaka,</p>
+                        <p class="text-sm mb-2">DH 1515, Bangladesh.</p>
+                        <p class="text-sm mb-2">exclusive@gmail.com</p>
+                        <p class="text-sm">+88015-88888-9999</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Account</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li>My Account</li>
+                            <li>Login / Register</li>
+                            <li>Cart</li>
+                            <li>Wishlist</li>
+                            <li>Shop</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Quick Link</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li>Privacy Policy</li>
+                            <li>Terms Of Use</li>
+                            <li>FAQ</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Download App</h3>
+                        <p class="text-xs mb-4 text-gray-400">
+                            Save $3 with App New User Only
+                        </p>
+
+                        <div class="flex gap-4 mb-6">
+                            <img src="Qr Code.png" class="w-24 h-24" alt="QR" />
+                            <div class="flex flex-col gap-2">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                    class="h-10" alt="Google Play" />
+                                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                    class="h-10" alt="App Store" />
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 items-center">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm text-gray-500">
+                    © Copyright Rimel 2022. All right reserved
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>

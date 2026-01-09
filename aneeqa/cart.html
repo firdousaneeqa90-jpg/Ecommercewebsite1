@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="flex justify-center gap-3 bg-black h-10 p-2">
+        <p class="text-white">Summer Sale for all Swim Suits and Free Express Delivery-50%!</p>
+        <a href="shop.html" class="text-white font-bold">Shop Now</a>
+        <p class="ml-60 text-white">English<i class="fa-solid fa-angle-down"></i></p>
+    </div>
+    <!--nav bar-->
+    <nav class="flex justify-around p-5">
+        <div>
+            <p class="font-bold text-2xl">Exclusive</p>
+        </div>
+        <div class="">
+            <ul class="flex gap-6">
+                <li><a href="index.html" class="text hover:underline">Home</a></li>
+                <li><a href="contact.html" class="text hover:underline">Contact</a></li>
+                <li><a href="about.html" class="text hover:underline">About</a></li>
+                <li><a href="sign.html" class="text hover:underline">Sign Up</a></li>
+            </ul>
+        </div>
+        <div class="flex justify-between gap-3">
+            <form class=" border-1 border-solid w-55 rounded-xl border-gray-400">
+                <select name="search1" id="search">
+                    <option selected disabled>What are you looking for?
+                    </option>
+                </select>
+            </form>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+    </nav>
+    <hr>
+     <div class="bg-gray-50">
+        <!-- PAGE WRAPPER -->
+        <div class="max-w-6xl mx-auto px-6 py-10">
+
+
+            <div class="max-w-6xl mx-auto px-6 py-6">
+                <p class="text-sm text-gray-500">
+                    <a href="index.html" class="hover:text-black">Home</a>
+                    <span class="mx-1">/</span>
+                    <span class="text-gray-800 font-medium">Cart</span>
+                </p>
+            </div>
+
+
+            <!-- CART TABLE -->
+            <div class="bg-white rounded-lg shadow-sm mb-10">
+
+                <!-- Table Header -->
+                <div class="grid grid-cols-4 gap-4 px-6 py-4 border-b text-sm font-medium text-gray-600">
+                    <div>Product</div>
+                    <div>Price</div>
+                    <div>Quantity</div>
+                    <div>Subtotal</div>
+                </div>
+
+                <!-- Item 1 -->
+                <div class="grid grid-cols-4 gap-4 px-6 py-6 items-center border-b text-sm">
+                    <div class="flex items-center gap-4">
+                        <span class="text-red-500 cursor-pointer">✖</span>
+                        <img src="/monitor.jpeg" alt="" class="w-12">
+                        <span>LCD Monitor</span>
+                    </div>
+                    <div>$650</div>
+                    <div>
+                        <input type="number" value="1" class="w-16 border rounded-md px-2 py-1">
+                    </div>
+                    <div class="font-medium">$650</div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="grid grid-cols-4 gap-4 px-6 py-6 items-center text-sm">
+                    <div class="flex items-center gap-4">
+                        <img src="/redcon.jpeg" alt="" class="w-12">
+                        <span>HI Gamepad</span>
+                    </div>
+                    <div>$550</div>
+                    <div>
+                        <input type="number" value="2" class="w-16 border rounded-md px-2 py-1">
+                    </div>
+                    <div class="font-medium">$1100</div>
+                </div>
+
+            </div>
+
+            <!-- BUTTONS -->
+            <div class="flex justify-between mb-12">
+                <button class="border px-6 py-3 rounded-md text-sm hover:bg-gray-100">
+                    Return To Shop
+                </button>
+                <button class="border px-6 py-3 rounded-md text-sm hover:bg-gray-100">
+                    Update Cart
+                </button>
+            </div>
+
+            <!-- BOTTOM SECTION -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <!-- Coupon -->
+                <div class=" gap-1">
+                    <input type="text" placeholder="Coupon Code" class="border rounded-md  px-6 py-3">
+                    <button class="bg-red-500 text-white px-6 py-3 rounded-md hover:bg-red-600">
+                        Apply Coupon
+                    </button>
+                </div>
+
+                <!-- Cart Total -->
+                <div class="border rounded-lg p-6 bg-white">
+                    <h3 class="text-lg font-semibold mb-4">Cart Total</h3>
+
+                    <div class="flex justify-between text-sm mb-3">
+                        <span>Subtotal:</span>
+                        <span>$1750</span>
+                    </div>
+
+                    <div class="flex justify-between text-sm mb-3 border-b pb-3">
+                        <span>Shipping:</span>
+                        <span class="text-gray-600">Free</span>
+                    </div>
+
+                    <div class="flex justify-between font-semibold mb-6">
+                        <span>Total:</span>
+                        <span>$1750</span>
+                    </div>
+
+                    <button class="w-full bg-red-500 text-white py-3 rounded-md hover:bg--600">
+                        Proceed to checkout
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
+<footer class="w-full bg-black text-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-16 py-20">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-12">
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Exclusive</h3>
+                        <p class="mb-2">Subscribe</p>
+                        <p class="text-sm mb-4">Get 10% off your first order</p>
+                        <div class="flex items-center border border-gray-600 rounded px-3 py-2 max-w-xs">
+                            <input type="email" placeholder="Enter your email"
+                                class="bg-transparent outline-none flex-1 text-sm placeholder-gray-500" />
+                            <span class="">➤</span>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Support</h3>
+                        <p class="text-sm mb-2">111 Bijoy sarani, Dhaka,</p>
+                        <p class="text-sm mb-2">DH 1515, Bangladesh.</p>
+                        <p class="text-sm mb-2">exclusive@gmail.com</p>
+                        <p class="text-sm">+88015-88888-9999</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Account</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li>My Account</li>
+                            <li>Login / Register</li>
+                            <li>Cart</li>
+                            <li>Wishlist</li>
+                            <li>Shop</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Quick Link</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li>Privacy Policy</li>
+                            <li>Terms Of Use</li>
+                            <li>FAQ</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">Download App</h3>
+                        <p class="text-xs mb-4 text-gray-400">
+                            Save $3 with App New User Only
+                        </p>
+
+                        <div class="flex gap-4 mb-6">
+                            <img src="Qr Code.png" class="w-24 h-24" alt="QR" />
+                            <div class="flex flex-col gap-2">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                    class="h-10" alt="Google Play" />
+                                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                    class="h-10" alt="App Store" />
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 items-center">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm text-gray-500">
+                    © Copyright Rimel 2022. All right reserved
+                </div>
+            </div>
+        </footer>
+
+</body>
